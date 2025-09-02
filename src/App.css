@@ -1,0 +1,39 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: left;
+
+}
+
+form {
+  border: 1px solid #ccc;
+  padding: 20px;
+  width: 350px;
+  margin: 0 auto 2rem auto;
+}
+
+form label {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+form input[type="text"],
+form input[type="tel"] {
+  display: block;
+  width: 40%;
+  margin-bottom: 20px;
+  padding: 6px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 2px;
+}
+
+form button {
+  padding: 6px 16px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  cursor: pointer;
+}
